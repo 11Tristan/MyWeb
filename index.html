@@ -140,7 +140,7 @@
     }
     .gallery img {
       width: 100%;
-      height: 150px;
+      aspect-ratio: 16 / 9;
       object-fit: cover;
       display: block;
       transition: transform 0.5s;
@@ -187,12 +187,13 @@
   <div class="container">
     <header>
       <!-- 大頭照：把 src 換成你的照片網址 -->
-      <img class="avatar" src="https://picsum.photos/id/64/300/300" alt="Tristan 的大頭照">
+      <img class="avatar" src="images/avatar.jpg" alt="Tristan 的頭像：骷髏與蛇的圖騰">
       <h1>Tristan</h1>
       <p class="title">3D 藝術家</p>
       <div class="contact">
         <a class="btn" href="mailto:you@example.com">✉ Email</a>
         <a class="btn" href="https://github.com/11Tristan">GitHub</a>
+        <a class="btn" href="https://www.youtube.com/@transformmation">YouTube</a>
       </div>
     </header>
 
@@ -228,26 +229,22 @@
       <!-- 圖片：把 src 換成你的圖片網址，想加更多就複製一整個 <figure> -->
       <div class="gallery">
         <figure>
-          <img src="https://picsum.photos/id/180/600/400" alt="作品一截圖">
-          <figcaption>作品一：個人履歷網頁</figcaption>
+          <img src="images/work-1.jpg" alt="戴著骷髏頭與彎角、藍色鬃毛的蛇形角色，在雲層前張開大嘴">
+          <figcaption>3D 角色作品 01</figcaption>
         </figure>
         <figure>
-          <img src="https://picsum.photos/id/0/600/400" alt="作品二截圖">
-          <figcaption>作品二：咖啡店官網</figcaption>
-        </figure>
-        <figure>
-          <img src="https://picsum.photos/id/119/600/400" alt="作品三截圖">
-          <figcaption>作品三：待辦清單 App</figcaption>
+          <img src="images/work-2.jpg" alt="同一個蛇形角色的廣角近照，身體在天空中彎成弧形">
+          <figcaption>3D 角色作品 02</figcaption>
         </figure>
       </div>
     </section>
 
     <section>
-      <h2>自我介紹影片</h2>
-      <!-- YouTube 影片：把 VIDEO_ID 換成你影片網址 watch?v= 後面那串 -->
+      <h2>影片作品</h2>
+      <!-- YouTube 影片：想換影片，就把 embed/ 後面那串換成影片網址 watch?v= 後面那串 -->
       <div class="video">
-        <iframe src="https://www.youtube.com/embed/VIDEO_ID"
-                title="自我介紹影片"
+        <iframe src="https://www.youtube.com/embed/m4wQrvHHejw"
+                title="當我用特效把自己變成反派，亂入《蜘蛛人:重生日》！"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowfullscreen></iframe>
       </div>
